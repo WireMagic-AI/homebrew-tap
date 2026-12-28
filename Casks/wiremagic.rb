@@ -1,9 +1,9 @@
 cask "wiremagic" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.3.0"
-  sha256 arm:   "1abfc9abccae4a4aa80f40c55ef027933de893fb97cb509d82ecdc8a79985cc1",
-         intel: "9a4b03a6a5c6caed325c6fa9b00583fec813d25075e222e5f48fc91da5d65cac"
+  version "1.3.1"
+  sha256 arm:   "4c3ef38648a9a03ec763458bcd2ade7a50e9e7e253672244f5eac9c06dfda266",
+         intel: "316ec1a82a8ed014d2a7a35b9e5146f01787ee077b28f2ec45cec19080b3e45c"
 
   url "https://updates.wiremagic.app/stable/mac/#{arch}/WireMagic-#{version}-mac-#{arch}.dmg"
   name "WireMagic"
